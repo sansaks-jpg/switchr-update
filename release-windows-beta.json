@@ -1,18 +1,18 @@
 {
-  "version": "1.0.0",
-  "url": "https://github.com/sansaks-jpg/switchr-update/releases/tag/v1.0.0",
+  "version": "0.01",
+  "url": "https://github.com/sansaks-jpg/switchr-update/releases/tag/v0.01",
   "size_mb": null,
   "min_windows": "10.0.19041",
   "sha256": "",
   "notes": [
-    "Rilis Pertama Switchr v1.0.0 (Kanal Beta — sejajar dengan rilis stabil perdana).",
+    "Rilis Pertama Switchr v0.01 (Kanal Beta — sejajar dengan rilis stabil perdana).",
     "Engine GPU Direct3D 11 dengan dukungan HDR 10-bit (PQ/HLG), Program/Preview (PGM/PVW), 4 Overlay/DSK, T-Bar, transisi Cut/Fade/Merge/Wipe/Stinger, dan MultiView.",
     "Input lengkap: kamera & capture card (DirectShow, Media Foundation, DeckLink, AJA NTV2), NDI®, SRT, RTMP/RTSP/HLS, Desktop & Game Capture, Web Browser CEF, Instant Replay, dan SwitchrCall.",
     "Audio Mixer 8-Bus (Master + Bus A–G) dengan EQ 10-band, Compressor, Gate, Sidechain, Limiter, Loudness Meter EBU R128, RNNoise, dan plugin VST3.",
     "Hardware encoding NVENC/AMF/QSV, rekaman Hybrid fMP4 multi-track crash-safe, streaming RTMP/SRT/WHIP-WHEP, Virtual Camera 4-kanal, serta Web Controller, Web Tally, HTTP/TCP API, OSC, MIDI, dan scripting JavaScript."
   ],
   "notes_en": [
-    "First Release of Switchr v1.0.0 (Beta channel — aligned with the initial stable release).",
+    "First Release of Switchr v0.01 (Beta channel — aligned with the initial stable release).",
     "Direct3D 11 GPU compositing engine with 10-bit HDR (PQ/HLG), Program/Preview (PGM/PVW), 4 Overlay/DSK layers, T-Bar, Cut/Fade/Merge/Wipe/Stinger transitions, and MultiView.",
     "Broad input support: cameras & capture cards (DirectShow, Media Foundation, DeckLink, AJA NTV2), NDI®, SRT, RTMP/RTSP/HLS, Desktop & Game Capture, CEF Web Browser, Instant Replay, and SwitchrCall.",
     "8-Bus Audio Mixer (Master + Aux A–G) with 10-band EQ, Compressor, Gate, Sidechain ducking, Brickwall Limiter, EBU R128 Loudness Meter, RNNoise, and VST3 plugins.",
