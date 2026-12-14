@@ -1,9 +1,9 @@
 {
-  "version": "0.02",
-  "url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.02/Switchr-Setup-win-x64.exe",
+  "version": "0.02.1",
+  "url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.02.1/Switchr-Setup-win-x64.exe",
   "size_mb": 226.7,
   "min_windows": "10.0.19041",
-  "sha256": "cfd4d6bb4d13903b1a81748e3a34687007efd5ea0be20f283555023d7a19ad22",
+  "sha256": "d9b4c1244f7bfe1546f0b655e205d3212a0c75f7dde05d46f80f1462a97691fb",
   "notes": [
     "Rilis Pertama Switchr v0.01 (Kanal Beta — sejajar dengan rilis stabil perdana).",
     "Engine GPU Direct3D 11 dengan dukungan HDR 10-bit (PQ/HLG), Program/Preview (PGM/PVW), 4 Overlay/DSK, T-Bar, transisi Cut/Fade/Merge/Wipe/Stinger, dan MultiView.",

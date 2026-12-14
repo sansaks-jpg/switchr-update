@@ -1,18 +1,18 @@
 {
-  "version": "0.02",
-  "url": "https://github.com/sansaks-jpg/switchr-update/releases/tag/v0.02",
+  "version": "0.02.1",
+  "url": "https://github.com/sansaks-jpg/switchr-update/releases/tag/v0.02.1",
   "size_mb": 226.7,
   "min_windows": "10.0.19041",
   "min_macos": "14",
-  "sha256": "cfd4d6bb4d13903b1a81748e3a34687007efd5ea0be20f283555023d7a19ad22",
+  "sha256": "d9b4c1244f7bfe1546f0b655e205d3212a0c75f7dde05d46f80f1462a97691fb",
   "platforms": {
     "windows": {
-      "url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.02/Switchr-Setup-win-x64.exe",
+      "url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.02.1/Switchr-Setup-win-x64.exe",
       "min_os": "10.0.19041",
       "installer": "Switchr-Setup-win-x64.exe",
       "portable": "Switchr-Portable-win-x64.zip",
       "size_mb": 226.7,
-      "sha256": "cfd4d6bb4d13903b1a81748e3a34687007efd5ea0be20f283555023d7a19ad22",
+      "sha256": "d9b4c1244f7bfe1546f0b655e205d3212a0c75f7dde05d46f80f1462a97691fb",
       "portable_url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.01/Switchr-Portable-win-x64.zip",
       "portable_size_mb": 257.9,
       "portable_sha256": "81f82c5ac2a06f408c9444da1781da1f8be8832e27671f5dbc3c8a07f00f15f0"
@@ -25,10 +25,10 @@
       "sha256": ""
     },
     "linux": {
-      "url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.02/Switchr-linux-x64.tar.gz",
+      "url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.02.1/Switchr-linux-x64.tar.gz",
       "installer": "Switchr-linux-x64.tar.gz",
       "size_mb": 57.3,
-      "sha256": "3ecf18990c141f4d00f17ae462809271363209cff5bed9408cd51789f8bad323"
+      "sha256": "67b445585b68bdb5cd846073cae3dcc1c2622b276b5b258f2dabfc67e75dd005"
     }
   },
   "notes": [
