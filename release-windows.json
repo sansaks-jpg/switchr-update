@@ -1,9 +1,9 @@
 {
-  "version": "0.01",
-  "url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.01/Switchr-Setup-win-x64.exe",
-  "size_mb": 180.7,
+  "version": "0.02",
+  "url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.02/Switchr-Setup-win-x64.exe",
+  "size_mb": 226.7,
   "min_windows": "10.0.19041",
-  "sha256": "8355c79fe4f16f9c9c6684837263c0d63a849694e137f867d50af15386d3d8bc",
+  "sha256": "cfd4d6bb4d13903b1a81748e3a34687007efd5ea0be20f283555023d7a19ad22",
   "notes": [
     "Rilis Pertama Switchr v0.01 — aplikasi live broadcast production switcher berbasis .NET 10 dan native C/C++.",
     "Engine GPU Direct3D 11 dengan dukungan HDR 10-bit (PQ/HLG), Program/Preview (PGM/PVW), 4 Overlay/DSK, T-Bar, transisi Cut/Fade/Merge/Wipe/Stinger, dan MultiView.",

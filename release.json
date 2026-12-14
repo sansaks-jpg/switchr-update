@@ -1,34 +1,34 @@
 {
-  "version": "0.01",
-  "url": "https://github.com/sansaks-jpg/switchr-update/releases/tag/v0.01",
-  "size_mb": 180.7,
+  "version": "0.02",
+  "url": "https://github.com/sansaks-jpg/switchr-update/releases/tag/v0.02",
+  "size_mb": 226.7,
   "min_windows": "10.0.19041",
   "min_macos": "14",
-  "sha256": "8355c79fe4f16f9c9c6684837263c0d63a849694e137f867d50af15386d3d8bc",
+  "sha256": "cfd4d6bb4d13903b1a81748e3a34687007efd5ea0be20f283555023d7a19ad22",
   "platforms": {
     "windows": {
-      "url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.01/Switchr-Setup-win-x64.exe",
+      "url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.02/Switchr-Setup-win-x64.exe",
       "min_os": "10.0.19041",
       "installer": "Switchr-Setup-win-x64.exe",
       "portable": "Switchr-Portable-win-x64.zip",
-      "size_mb": 180.7,
-      "sha256": "8355c79fe4f16f9c9c6684837263c0d63a849694e137f867d50af15386d3d8bc",
+      "size_mb": 226.7,
+      "sha256": "cfd4d6bb4d13903b1a81748e3a34687007efd5ea0be20f283555023d7a19ad22",
       "portable_url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.01/Switchr-Portable-win-x64.zip",
       "portable_size_mb": 257.9,
       "portable_sha256": "81f82c5ac2a06f408c9444da1781da1f8be8832e27671f5dbc3c8a07f00f15f0"
     },
     "macos": {
-      "url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.01/Switchr-macos-arm64.dmg",
+      "url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.02/Switchr-macos-arm64.dmg",
       "min_os": "14",
       "installer": "Switchr-macos-arm64.dmg",
-      "size_mb": 50.3,
-      "sha256": "93eb089839ec60986c0cdc32a6d5bfec0d6349bffb15fba097f44ee324793e09"
+      "size_mb": null,
+      "sha256": ""
     },
     "linux": {
-      "url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.01/Switchr-linux-x64.tar.gz",
+      "url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.02/Switchr-linux-x64.tar.gz",
       "installer": "Switchr-linux-x64.tar.gz",
-      "size_mb": 43.9,
-      "sha256": "0898417f395406d51fb9256b25e3d0ac8e57ee719c75f458bbe658f52d368869"
+      "size_mb": 57.3,
+      "sha256": "3ecf18990c141f4d00f17ae462809271363209cff5bed9408cd51789f8bad323"
     }
   },
   "notes": [
