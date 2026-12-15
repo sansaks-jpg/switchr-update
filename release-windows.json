@@ -2,20 +2,21 @@
   "version": "0.03",
   "url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.03/Switchr-Setup-win-x64.exe",
   "size_mb": 226.8,
+  "size_bytes": 237770322,
   "min_windows": "10.0.19041",
   "sha256": "9e1dc4917a638c0621c3c6b144d4a15c244c07bc5efdd844fff94bc1bebd9159",
+  "portable_url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.03/Switchr-Portable-win-x64.zip",
+  "portable_size_mb": 312.1,
+  "portable_size_bytes": 327299916,
+  "portable_sha256": "dab706c377d54c1a1aa7424892760cad4457295b4e85cd6eec32d4cf361efe",
   "notes": [
-    "Rilis Pertama Switchr v0.01 — aplikasi live broadcast production switcher berbasis .NET 10 dan native C/C++.",
-    "Engine GPU Direct3D 11 dengan dukungan HDR 10-bit (PQ/HLG), Program/Preview (PGM/PVW), 4 Overlay/DSK, T-Bar, transisi Cut/Fade/Merge/Wipe/Stinger, dan MultiView.",
-    "Input lengkap: kamera & capture card (DirectShow, Media Foundation, DeckLink, AJA NTV2), NDI®, SRT, RTMP/RTSP/HLS, Desktop & Game Capture, Web Browser CEF, Instant Replay, dan SwitchrCall.",
-    "Audio Mixer 8-Bus (Master + Bus A–G) dengan EQ 10-band, Compressor, Gate, Sidechain, Limiter, Loudness Meter EBU R128, RNNoise, dan plugin VST3.",
-    "Hardware encoding NVENC/AMF/QSV, rekaman Hybrid fMP4 multi-track crash-safe, streaming RTMP/SRT/WHIP-WHEP, Virtual Camera 4-kanal, serta Web Controller, Web Tally, HTTP/TCP API, OSC, MIDI, dan scripting JavaScript."
+    "Pembaruan Switchr v0.03 — mendukung pembaruan native langsung di dalam aplikasi (Installer & Portable ZIP) dengan verifikasi SHA-256.",
+    "Perbaikan stabilitas audio mixer, Zoom multi-video dengan Auto Mix-Minus, dan dukungan vMix Virtual Set bawaan.",
+    "Peningkatan performa render GPU Direct3D 11, telemetri FPS/CPU/GPU, serta perbaikan penanganan shutdown CEF dan Virtual Camera."
   ],
   "notes_en": [
-    "First Release of Switchr v0.01 — live broadcast production switcher built on .NET 10 and native C/C++.",
-    "Direct3D 11 GPU compositing engine with 10-bit HDR (PQ/HLG), Program/Preview (PGM/PVW), 4 Overlay/DSK layers, T-Bar, Cut/Fade/Merge/Wipe/Stinger transitions, and MultiView.",
-    "Broad input support: cameras & capture cards (DirectShow, Media Foundation, DeckLink, AJA NTV2), NDI®, SRT, RTMP/RTSP/HLS, Desktop & Game Capture, CEF Web Browser, Instant Replay, and SwitchrCall.",
-    "8-Bus Audio Mixer (Master + Aux A–G) with 10-band EQ, Compressor, Gate, Sidechain ducking, Brickwall Limiter, EBU R128 Loudness Meter, RNNoise, and VST3 plugins.",
-    "Hardware encoding (NVENC/AMF/QSV), crash-safe multi-track Hybrid fMP4 recording, RTMP/SRT/WHIP-WHEP streaming, 4-channel Virtual Camera, plus built-in Web Controller, Web Tally, HTTP/TCP API, OSC, MIDI, and JavaScript scripting."
+    "Switchr v0.03 update — supports in-app native updates (Installer & Portable ZIP) with SHA-256 verification.",
+    "Audio mixer stability improvements, Zoom multi-video with Auto Mix-Minus, and native vMix Virtual Set support.",
+    "Direct3D 11 GPU render performance improvements, FPS/CPU/GPU telemetry, plus cleaner CEF and Virtual Camera shutdown handling."
   ]
 }
