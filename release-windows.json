@@ -1,22 +1,22 @@
 {
   "version": "0.04",
   "url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.04/Switchr-Setup-win-x64.exe",
-  "size_mb": 226.8,
-  "size_bytes": 237805808,
+  "size_mb": 226.9,
+  "size_bytes": 237888396,
   "min_windows": "10.0.19041",
-  "sha256": "ea45d7b53016a9b5059ff88529a27b6679cdb134df58ad52f8554bebec117619",
+  "sha256": "df52d73f617642a2f054af417e22511bbd38a07418b1b25d1bf41b27b281e82c",
   "portable_url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.04/Switchr-Portable-win-x64.zip",
-  "portable_size_mb": 312.2,
-  "portable_size_bytes": 327367051,
-  "portable_sha256": "e898719c2e480c64d27011c0f1e7f2187bb605a11f36db868dd805e0bc266364",
+  "portable_size_mb": 312.3,
+  "portable_size_bytes": 327520726,
+  "portable_sha256": "fad72d87bb6eea5f610fc5a7a58afa578d3dae8a373fd2bc6c268e732339c518",
   "notes": [
-    "Pembaruan Switchr v0.03 — mendukung pembaruan native langsung di dalam aplikasi (Installer & Portable ZIP) dengan verifikasi SHA-256.",
-    "Perbaikan stabilitas audio mixer, Zoom multi-video dengan Auto Mix-Minus, dan dukungan vMix Virtual Set bawaan.",
-    "Peningkatan performa render GPU Direct3D 11, telemetri FPS/CPU/GPU, serta perbaikan penanganan shutdown CEF dan Virtual Camera."
+    "Native Auto-Updater tanpa browser untuk Installer & Portable ZIP: unduhan resumable HTTP Range, 4x retry backoff, opsi Pasang Saat Tutup (Install on Exit), On-Air guard lengkap (Record/Stream/NDI/SRT/Fullscreen), dan NTFS hot-rename untuk DLL terkunci",
+    "Perombakan arsitektur Pro-Broadcast: akselerasi SIMD AudioMixer/DSP, optimasi pipeline D3D11/NVENC 16-slot + ring bitstream 64-slot, Virtual Set layer di tab Position & PositionEditor interaktif, serta pemecahan modular 5 UI God Files",
+    "Audit keamanan & stabilitas menyeluruh (#60, #63): penyelarasan ABI NVENC 12.0/12.2 & DTS B-frame, perbaikan teardown CEF/DirectShow/AJA/VST3/ScreenSource, batas OOM parser XLSX/XML, runasoriginaluser pada silent relaunch Inno Setup, dan pembaruan Tmds.DBus.Protocol 0.21.3"
   ],
   "notes_en": [
-    "Switchr v0.03 update — supports in-app native updates (Installer & Portable ZIP) with SHA-256 verification.",
-    "Audio mixer stability improvements, Zoom multi-video with Auto Mix-Minus, and native vMix Virtual Set support.",
-    "Direct3D 11 GPU render performance improvements, FPS/CPU/GPU telemetry, plus cleaner CEF and Virtual Camera shutdown handling."
+    "Browserless Native Auto-Updater for Installer & Portable ZIP: HTTP Range resumable downloads, 4x retry backoff, Install on Exit mode, full On-Air guard (Record/Stream/NDI/SRT/Fullscreen), and NTFS hot-rename for locked DLLs",
+    "Pro-Broadcast architecture overhaul: SIMD-accelerated AudioMixer/DSP, optimized D3D11/NVENC 16-slot + 64-slot bitstream ring, Virtual Set layers in Position tab & interactive PositionEditor, and modular UI refactoring",
+    "Comprehensive security & stability audit (#60, #63): NVENC 12.0/12.2 ABI & B-frame DTS alignment, CEF/DirectShow/AJA/VST3/ScreenSource teardown fixes, XLSX/XML OOM guards, Inno Setup runasoriginaluser silent relaunch, and Tmds.DBus.Protocol 0.21.3 update"
   ]
 }
