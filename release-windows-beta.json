@@ -1,24 +1,20 @@
 {
-  "version": "0.05",
-  "url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.05/Switchr-Setup-win-x64.exe",
-  "size_mb": 226.9,
-  "size_bytes": 237964328,
+  "version": "0.05.1",
+  "url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.05.1/Switchr-Setup-win-x64.exe",
+  "size_mb": 227.0,
+  "size_bytes": 237995473,
   "min_windows": "10.0.19041",
-  "sha256": "e8ffa1ef7b1cc9337347d88112efcc0a8f0c33edc6836a213169e0e12d5c86c0",
-  "portable_url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.05/Switchr-Portable-win-x64.zip",
+  "sha256": "7d8222d9c7c4e65bc1dfa0fe079923ffbf1ffca7e1d50c2929d0d4255d2493fa",
+  "portable_url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.05.1/Switchr-Portable-win-x64.zip",
   "portable_size_mb": 312.5,
-  "portable_size_bytes": 327718091,
-  "portable_sha256": "e9c0a020b15f6da1385d7902fc510a972aef259e551f0709c345615a8bf988ee",
+  "portable_size_bytes": 327719126,
+  "portable_sha256": "13d38b0fde6929d344188a5a7642fecbeed7e27f27f4ff8bfa8a531e018fd415",
   "notes": [
-    "Windowed MultiView, zoom rack input 70–150% (dukungan precision touchpad), dan menu Move To untuk penataan input cepat (#67)",
-    "12 transisi GPU baru, Mark In/Out pemutaran media, True Colour Range (Auto / Limited 16–235 / Full 0–255), serta Realtime Audio Monitor Mode rendah latensi (#68, #70)",
-    "Diagnostik kamera & pemilih Capture Method (Auto/MediaFoundation/DirectShow), MultiCorder IsoFolder/IsoFormat SSD, enkripsi kredensial preset di batas persistensi (AES-256-GCM), serta buffer audio WebView2 ~70 ms (#69, #70)",
-    "Perbaikan stabilitas P0 (SwapChain leak InputSettings, keamanan Fullscreen layar utama, eksklusi aset Virtual Set dari SingleFile) dan audit harian keamanan/stabilitas lintas 34 file (#65, #66, #71)"
+    "Hotfix crash startup Direct3D 11 akibat peringatan FXC X3571 yang diperlakukan sebagai error X3129 pada fungsi pow() transisi Flash (Switchr.hlsl baris 875), disertai guard non-negatif pada hlgOetf (baris 194)",
+    "Menambahkan guard audit statis HLSL (HlslStaticAuditTests) untuk mencegah regresi pemanggilan pow() tanpa guard non-negatif (X3571) serta memverifikasi kompilasi semua 16 entry point shader di Windows"
   ],
   "notes_en": [
-    "Windowed MultiView, 70–150% input rack zoom (with precision touchpad support), and Move To context menu for fast input ordering (#67)",
-    "12 new GPU transitions, media Mark In/Out playback, True Colour Range (Auto / Limited 16–235 / Full 0–255), and low-latency Realtime Audio Monitor Mode (#68, #70)",
-    "Camera diagnostics & Capture Method selector (Auto/MediaFoundation/DirectShow), MultiCorder IsoFolder/IsoFormat SSD options, persistence-boundary preset secret encryption (AES-256-GCM), and ~70 ms WebView2 audio buffer (#69, #70)",
-    "P0 stability fixes (InputSettings SwapChain leak, primary-screen Fullscreen safety, Virtual Set SingleFile asset exclusion) and daily stability/security sweep across 34 files (#65, #66, #71)"
+    "Hotfix for Direct3D 11 startup crash caused by FXC warning X3571 treated as error X3129 on pow() in the Flash transition (Switchr.hlsl line 875), plus a defensive non-negative guard in hlgOetf (line 194)",
+    "Added HLSL static audit guard (HlslStaticAuditTests) to prevent unguarded pow() regressions (X3571) and verify compilation of all 16 shader entry points on Windows"
   ]
 }
