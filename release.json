@@ -1,40 +1,42 @@
 {
-  "version": "0.04",
-  "url": "https://github.com/sansaks-jpg/switchr-update/releases/tag/v0.04",
+  "version": "0.05",
+  "url": "https://github.com/sansaks-jpg/switchr-update/releases/tag/v0.05",
   "size_mb": 226.9,
-  "size_bytes": 237888396,
+  "size_bytes": 237964328,
   "min_windows": "10.0.19041",
-  "sha256": "df52d73f617642a2f054af417e22511bbd38a07418b1b25d1bf41b27b281e82c",
+  "sha256": "e8ffa1ef7b1cc9337347d88112efcc0a8f0c33edc6836a213169e0e12d5c86c0",
   "platforms": {
     "windows": {
-      "url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.04/Switchr-Setup-win-x64.exe",
+      "url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.05/Switchr-Setup-win-x64.exe",
       "min_os": "10.0.19041",
       "installer": "Switchr-Setup-win-x64.exe",
       "portable": "Switchr-Portable-win-x64.zip",
       "size_mb": 226.9,
-      "size_bytes": 237888396,
-      "sha256": "df52d73f617642a2f054af417e22511bbd38a07418b1b25d1bf41b27b281e82c",
-      "portable_url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.04/Switchr-Portable-win-x64.zip",
-      "portable_size_mb": 312.3,
-      "portable_size_bytes": 327520726,
-      "portable_sha256": "fad72d87bb6eea5f610fc5a7a58afa578d3dae8a373fd2bc6c268e732339c518"
+      "size_bytes": 237964328,
+      "sha256": "e8ffa1ef7b1cc9337347d88112efcc0a8f0c33edc6836a213169e0e12d5c86c0",
+      "portable_url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.05/Switchr-Portable-win-x64.zip",
+      "portable_size_mb": 312.5,
+      "portable_size_bytes": 327718091,
+      "portable_sha256": "e9c0a020b15f6da1385d7902fc510a972aef259e551f0709c345615a8bf988ee"
     },
     "linux": {
-      "url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.04/Switchr-linux-x64.tar.gz",
+      "url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.05/Switchr-linux-x64.tar.gz",
       "installer": "Switchr-linux-x64.tar.gz",
       "size_mb": 57.4,
-      "size_bytes": 60177307,
-      "sha256": "a4317e4d067d39065514cd7b079893a708fc8149c5bc17e742666b009984d2a3"
+      "size_bytes": 60151821,
+      "sha256": "737244b10820def90eeabd1fbb671c59c8c7bd0c0f6922ff37fd7d71d9ce5635"
     }
   },
   "notes": [
-    "Native Auto-Updater tanpa browser untuk Installer & Portable ZIP: unduhan resumable HTTP Range, 4x retry backoff, opsi Pasang Saat Tutup (Install on Exit), On-Air guard lengkap (Record/Stream/NDI/SRT/Fullscreen), dan NTFS hot-rename untuk DLL terkunci",
-    "Perombakan arsitektur Pro-Broadcast: akselerasi SIMD AudioMixer/DSP, optimasi pipeline D3D11/NVENC 16-slot + ring bitstream 64-slot, Virtual Set layer di tab Position & PositionEditor interaktif, serta pemecahan modular 5 UI God Files",
-    "Audit keamanan & stabilitas menyeluruh (#60, #63): penyelarasan ABI NVENC 12.0/12.2 & DTS B-frame, perbaikan teardown CEF/DirectShow/AJA/VST3/ScreenSource, batas OOM parser XLSX/XML, runasoriginaluser pada silent relaunch Inno Setup, dan pembaruan Tmds.DBus.Protocol 0.21.3"
+    "Windowed MultiView, zoom rack input 70–150% (dukungan precision touchpad), dan menu Move To untuk penataan input cepat (#67)",
+    "12 transisi GPU baru, Mark In/Out pemutaran media, True Colour Range (Auto / Limited 16–235 / Full 0–255), serta Realtime Audio Monitor Mode rendah latensi (#68, #70)",
+    "Diagnostik kamera & pemilih Capture Method (Auto/MediaFoundation/DirectShow), MultiCorder IsoFolder/IsoFormat SSD, enkripsi kredensial preset di batas persistensi (AES-256-GCM), serta buffer audio WebView2 ~70 ms (#69, #70)",
+    "Perbaikan stabilitas P0 (SwapChain leak InputSettings, keamanan Fullscreen layar utama, eksklusi aset Virtual Set dari SingleFile) dan audit harian keamanan/stabilitas lintas 34 file (#65, #66, #71)"
   ],
   "notes_en": [
-    "Browserless Native Auto-Updater for Installer & Portable ZIP: HTTP Range resumable downloads, 4x retry backoff, Install on Exit mode, full On-Air guard (Record/Stream/NDI/SRT/Fullscreen), and NTFS hot-rename for locked DLLs",
-    "Pro-Broadcast architecture overhaul: SIMD-accelerated AudioMixer/DSP, optimized D3D11/NVENC 16-slot + 64-slot bitstream ring, Virtual Set layers in Position tab & interactive PositionEditor, and modular UI refactoring",
-    "Comprehensive security & stability audit (#60, #63): NVENC 12.0/12.2 ABI & B-frame DTS alignment, CEF/DirectShow/AJA/VST3/ScreenSource teardown fixes, XLSX/XML OOM guards, Inno Setup runasoriginaluser silent relaunch, and Tmds.DBus.Protocol 0.21.3 update"
+    "Windowed MultiView, 70–150% input rack zoom (with precision touchpad support), and Move To context menu for fast input ordering (#67)",
+    "12 new GPU transitions, media Mark In/Out playback, True Colour Range (Auto / Limited 16–235 / Full 0–255), and low-latency Realtime Audio Monitor Mode (#68, #70)",
+    "Camera diagnostics & Capture Method selector (Auto/MediaFoundation/DirectShow), MultiCorder IsoFolder/IsoFormat SSD options, persistence-boundary preset secret encryption (AES-256-GCM), and ~70 ms WebView2 audio buffer (#69, #70)",
+    "P0 stability fixes (InputSettings SwapChain leak, primary-screen Fullscreen safety, Virtual Set SingleFile asset exclusion) and daily stability/security sweep across 34 files (#65, #66, #71)"
   ]
 }
