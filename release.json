@@ -1,44 +1,46 @@
 {
-  "version": "0.05.2",
-  "url": "https://github.com/sansaks-jpg/switchr-update/releases/tag/v0.05.2",
-  "size_mb": 226.6,
-  "size_bytes": 237575882,
+  "version": "0.06",
+  "url": "https://github.com/sansaks-jpg/switchr-update/releases/tag/v0.06",
+  "size_mb": 226.7,
+  "size_bytes": 237693665,
   "min_windows": "10.0.19041",
-  "sha256": "d7cf1e3c2790fa99b3ec98a34bf2415d56be75f61ec1102675597c6646fd6194",
+  "sha256": "51989e32a961fb63c9a720011421d98af63019de1738b972fdbb71c72ebdab25",
   "platforms": {
     "windows": {
-      "url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.05.2/Switchr-Setup-win-x64.exe",
+      "url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.06/Switchr-Setup-win-x64.exe",
       "min_os": "10.0.19041",
       "installer": "Switchr-Setup-win-x64.exe",
       "portable": "Switchr-Portable-win-x64.zip",
-      "size_mb": 226.6,
-      "size_bytes": 237575882,
-      "sha256": "d7cf1e3c2790fa99b3ec98a34bf2415d56be75f61ec1102675597c6646fd6194",
-      "portable_url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.05.2/Switchr-Portable-win-x64.zip",
-      "portable_size_mb": 312.1,
-      "portable_size_bytes": 327260434,
-      "portable_sha256": "4621a7306e67d50105020077a117e9cb7b7016922282aa2e4e0ab15a0f1e43c4"
+      "size_mb": 226.7,
+      "size_bytes": 237693665,
+      "sha256": "51989e32a961fb63c9a720011421d98af63019de1738b972fdbb71c72ebdab25",
+      "portable_url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.06/Switchr-Portable-win-x64.zip",
+      "portable_size_mb": 312.2,
+      "portable_size_bytes": 327352351,
+      "portable_sha256": "d6ea1920ae566668a28875bf53604ae18a7ab29432f3cd48a894cda6ca03cf12"
     },
     "linux": {
-      "url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.05.2/Switchr-linux-x64.tar.gz",
+      "url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.06/Switchr-linux-x64.tar.gz",
       "installer": "Switchr-linux-x64.tar.gz",
       "size_mb": 57.4,
-      "size_bytes": 60179764,
-      "sha256": "552f14392556ee58245bc9868a06fd7ebf4eae56a30f373b9265739d49b2d67c"
+      "size_bytes": 60193115,
+      "sha256": "b060396cf6c5e6dd11774a700718a50049aaed462f40d9d711012464708347ad"
     }
   },
   "notes": [
-    "Audit harian 27+ perbaikan lintas Native C/C++ (UB left-shift PCM AJA NTV2, AVChannelLayout & validasi copy box D3D11 switchrff) dan Engine/HLSL (tone-mapping LinearScRgb, pembersihan tekstur _held saat shutdown, serta refresh LUT segar) (#74)",
-    "Stabilitas Audio & VST3: perbaikan konstanta kLatencyChanged (1<<3), barrier lock-free anti-UAF RefreshLatency/Dispose, keselarasan fase mix-minus PDC untuk Master & Bus tap, serta dukungan panel kontrol ASIO pada RealtimeAudioMonitor (#74)",
-    "Siklus hidup Capture & Recorder: penundaan pelepasan D3D11 WebBrowserSource, serialisasi shutdown COM Media Foundation pada CameraSource, pengamanan callback DirectShow, serta sinkronisasi FileGate GPU vs split/finish pada Recorder (#74)",
-    "Pengerasan Core Security & UI: batas 64 koneksi TcpApiServer, proteksi XXE/ukuran XML VmixVirtualSetParser, timeout & penanganan IOException mid-body DataSourceReader, perbaikan SecretCipher password URL, containment path API (termasuk drive root Windows), serta perbaikan leak/overlay di MainWindow, OutputWindow, SettingsWindow, dan AddInputWindow (#74)",
-    "Menambahkan rangkaian unit test regresi di seluruh domain (total 866/866 tes lulus) mencakup HDR/GPU pool, DSP mix-minus, COM VST3, capture, keamanan Core, dan ketahanan jaringan DataSourceReader (#74)"
+    "Pipeline GPU Zero-Copy end-to-end: GpuTexturePool, GpuBindingCache 16-slot LRU, jalur D3D11VA zero-copy untuk FFmpeg/Replay/CEF/WebView2 60fps dengan validasi lintas-device, pemulihan device mismatch, serta dukungan RGBA/P010 (#81)",
+    "Hardware Encoder Native (NVENC/AMF/QSV): NVENC async event completion dengan ring B-frame aman & flush EOS, perubahan bitrate dinamis (nvEncReconfigureEncoder), propagasi DTS/CTS B-frame + Enhanced RTMP HEVC, dan fallback otomatis CPU/MFT saat GPU gagal (#82)",
+    "Audio Low-Latency & ASIO Full-Duplex: AudioPacingThread MMCSS Critical dengan wake handle interruptible, AsioDriverHost full-duplex + AsioDirectRingOutput, buffer WASAPI/monitor lebih rapat, serta DSP RNNoise+Limiter pra-alokasi (#78)",
+    "Isolasi Crash VST3: trampoline SEH native (switchrvst3_guard) tanpa alokasi per-blok, sanitizer NaN, karantina plugin bermasalah, scanner VST3 out-of-process dengan deteksi host dotnet, serta blacklist atomik (#76)",
+    "Output Hardware Non-Blocking (DeckLink & AJA): antrean ring drop-oldest non-blocking dengan pemilik handle ref-counted anti-UAF, callback playback terjadwal DeckLink pada MTA thread, serta routing kanal & pacing VBI AutoCirculate AJA (#79)",
+    "Readback GPU & VirtualCam/Capture Berkecepatan Tinggi: salinan WC MOVNTDQA AVX2/SSE4.1 dengan MFENCE per-frame, GpuRingSlotLease zero-alloc, shader NV12/P010 satu-pass, SharedPicture event-wakeup tanpa drift PTS, dan jalur YUY2->NV12 AVX2/SSSE3 DirectShow (#77, #80)"
   ],
   "notes_en": [
-    "Daily audit with 27+ verified fixes across Native C/C++ (AJA NTV2 signed left-shift UB, switchrff AVChannelLayout & D3D11 copy-box validation) and Engine/HLSL (LinearScRgb tone-mapping, held-frame cleanup on shutdown, and fresh LUT lookup) (#74)",
-    "Audio & VST3 stability: corrected kLatencyChanged flag (1<<3), lock-free RefreshLatency/Dispose UAF barrier, PDC mix-minus phase alignment for Master & Bus taps, and ASIO control panel support in RealtimeAudioMonitor (#74)",
-    "Capture & Recorder lifecycle: deferred D3D11 disposal in WebBrowserSource, serialized Media Foundation COM shutdown in CameraSource, hardened DirectShow SampleGrabber callbacks, and FileGate synchronization in Recorder (#74)",
-    "Core Security & UI hardening: 64-connection cap in TcpApiServer, XXE/size limits in VmixVirtualSetParser, full-body timeout & mid-body IOException handling in DataSourceReader, SecretCipher URL password parsing, API path containment (including Windows drive roots), and lifecycle/dim-overlay fixes in MainWindow, OutputWindow, SettingsWindow, and AddInputWindow (#74)",
-    "Expanded regression test suite across all domains (866/866 tests passing) covering HDR/GPU pool, mix-minus DSP, VST3 COM interop, capture, Core security, and DataSourceReader network resilience (#74)"
+    "End-to-end GPU Zero-Copy pipeline: GpuTexturePool, 16-slot LRU GpuBindingCache, and D3D11VA zero-copy paths for FFmpeg/Replay/CEF/WebView2 at 60fps with cross-device validation, device-mismatch recovery, and RGBA/P010 support (#81)",
+    "Native Hardware Encoder (NVENC/AMF/QSV): async NVENC event completion with safe B-frame ring & EOS flush, dynamic bitrate reconfiguration (nvEncReconfigureEncoder), B-frame DTS/CTS + Enhanced RTMP HEVC propagation, and automatic CPU/MFT fallback on GPU fault (#82)",
+    "Low-Latency Audio & Full-Duplex ASIO: MMCSS Critical AudioPacingThread with interruptible wake handle, full-duplex AsioDriverHost + AsioDirectRingOutput, tighter WASAPI/monitor buffers, and preallocated RNNoise+Limiter DSP (#78)",
+    "VST3 Crash Isolation: native C++ SEH guard trampoline (switchrvst3_guard) with zero per-block allocations, NaN sanitizer, fault quarantine, out-of-process VST3 scanner with dotnet host detection, and atomic blacklist (#76)",
+    "Non-Blocking Hardware Output (DeckLink & AJA): non-blocking drop-oldest ring queue with ref-counted UAF-safe handle ownership, MTA-threaded DeckLink scheduled playback callbacks, and AJA AutoCirculate channel routing & VBI pacing (#79)",
+    "High-Speed GPU Readback & VirtualCam/Capture: AVX2/SSE4.1 MOVNTDQA write-combining readback with per-frame MFENCE, zero-alloc GpuRingSlotLease, single-pass NV12/P010 shaders, event-driven SharedPicture without PTS drift, and AVX2/SSSE3 DirectShow YUY2->NV12 conversion (#77, #80)"
   ]
 }
