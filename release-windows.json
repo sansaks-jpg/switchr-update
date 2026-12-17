@@ -1,20 +1,26 @@
 {
-  "version": "0.05.1",
-  "url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.05.1/Switchr-Setup-win-x64.exe",
-  "size_mb": 227.0,
-  "size_bytes": 237995473,
+  "version": "0.05.2",
+  "url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.05.2/Switchr-Setup-win-x64.exe",
+  "size_mb": 226.6,
+  "size_bytes": 237575882,
   "min_windows": "10.0.19041",
-  "sha256": "7d8222d9c7c4e65bc1dfa0fe079923ffbf1ffca7e1d50c2929d0d4255d2493fa",
-  "portable_url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.05.1/Switchr-Portable-win-x64.zip",
-  "portable_size_mb": 312.5,
-  "portable_size_bytes": 327719126,
-  "portable_sha256": "13d38b0fde6929d344188a5a7642fecbeed7e27f27f4ff8bfa8a531e018fd415",
+  "sha256": "d7cf1e3c2790fa99b3ec98a34bf2415d56be75f61ec1102675597c6646fd6194",
+  "portable_url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.05.2/Switchr-Portable-win-x64.zip",
+  "portable_size_mb": 312.1,
+  "portable_size_bytes": 327260434,
+  "portable_sha256": "4621a7306e67d50105020077a117e9cb7b7016922282aa2e4e0ab15a0f1e43c4",
   "notes": [
-    "Hotfix crash startup Direct3D 11 akibat peringatan FXC X3571 yang diperlakukan sebagai error X3129 pada fungsi pow() transisi Flash (Switchr.hlsl baris 875), disertai guard non-negatif pada hlgOetf (baris 194)",
-    "Menambahkan guard audit statis HLSL (HlslStaticAuditTests) untuk mencegah regresi pemanggilan pow() tanpa guard non-negatif (X3571) serta memverifikasi kompilasi semua 16 entry point shader di Windows"
+    "Audit harian 27+ perbaikan lintas Native C/C++ (UB left-shift PCM AJA NTV2, AVChannelLayout & validasi copy box D3D11 switchrff) dan Engine/HLSL (tone-mapping LinearScRgb, pembersihan tekstur _held saat shutdown, serta refresh LUT segar) (#74)",
+    "Stabilitas Audio & VST3: perbaikan konstanta kLatencyChanged (1<<3), barrier lock-free anti-UAF RefreshLatency/Dispose, keselarasan fase mix-minus PDC untuk Master & Bus tap, serta dukungan panel kontrol ASIO pada RealtimeAudioMonitor (#74)",
+    "Siklus hidup Capture & Recorder: penundaan pelepasan D3D11 WebBrowserSource, serialisasi shutdown COM Media Foundation pada CameraSource, pengamanan callback DirectShow, serta sinkronisasi FileGate GPU vs split/finish pada Recorder (#74)",
+    "Pengerasan Core Security & UI: batas 64 koneksi TcpApiServer, proteksi XXE/ukuran XML VmixVirtualSetParser, timeout & penanganan IOException mid-body DataSourceReader, perbaikan SecretCipher password URL, containment path API (termasuk drive root Windows), serta perbaikan leak/overlay di MainWindow, OutputWindow, SettingsWindow, dan AddInputWindow (#74)",
+    "Menambahkan rangkaian unit test regresi di seluruh domain (total 866/866 tes lulus) mencakup HDR/GPU pool, DSP mix-minus, COM VST3, capture, keamanan Core, dan ketahanan jaringan DataSourceReader (#74)"
   ],
   "notes_en": [
-    "Hotfix for Direct3D 11 startup crash caused by FXC warning X3571 treated as error X3129 on pow() in the Flash transition (Switchr.hlsl line 875), plus a defensive non-negative guard in hlgOetf (line 194)",
-    "Added HLSL static audit guard (HlslStaticAuditTests) to prevent unguarded pow() regressions (X3571) and verify compilation of all 16 shader entry points on Windows"
+    "Daily audit with 27+ verified fixes across Native C/C++ (AJA NTV2 signed left-shift UB, switchrff AVChannelLayout & D3D11 copy-box validation) and Engine/HLSL (LinearScRgb tone-mapping, held-frame cleanup on shutdown, and fresh LUT lookup) (#74)",
+    "Audio & VST3 stability: corrected kLatencyChanged flag (1<<3), lock-free RefreshLatency/Dispose UAF barrier, PDC mix-minus phase alignment for Master & Bus taps, and ASIO control panel support in RealtimeAudioMonitor (#74)",
+    "Capture & Recorder lifecycle: deferred D3D11 disposal in WebBrowserSource, serialized Media Foundation COM shutdown in CameraSource, hardened DirectShow SampleGrabber callbacks, and FileGate synchronization in Recorder (#74)",
+    "Core Security & UI hardening: 64-connection cap in TcpApiServer, XXE/size limits in VmixVirtualSetParser, full-body timeout & mid-body IOException handling in DataSourceReader, SecretCipher URL password parsing, API path containment (including Windows drive roots), and lifecycle/dim-overlay fixes in MainWindow, OutputWindow, SettingsWindow, and AddInputWindow (#74)",
+    "Expanded regression test suite across all domains (866/866 tests passing) covering HDR/GPU pool, mix-minus DSP, VST3 COM interop, capture, Core security, and DataSourceReader network resilience (#74)"
   ]
 }
