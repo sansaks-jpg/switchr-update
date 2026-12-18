@@ -1,46 +1,42 @@
 {
-  "version": "0.06",
-  "url": "https://github.com/sansaks-jpg/switchr-update/releases/tag/v0.06",
+  "version": "0.07",
+  "url": "https://github.com/sansaks-jpg/switchr-update/releases/tag/v0.07",
   "size_mb": 226.7,
-  "size_bytes": 237693665,
+  "size_bytes": 237690258,
   "min_windows": "10.0.19041",
-  "sha256": "51989e32a961fb63c9a720011421d98af63019de1738b972fdbb71c72ebdab25",
+  "sha256": "5ba8c58f30899cbe131dea97c3ffa299d9b6e2852b4aa132f3e639dfc7a20209",
   "platforms": {
     "windows": {
-      "url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.06/Switchr-Setup-win-x64.exe",
+      "url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.07/Switchr-Setup-win-x64.exe",
       "min_os": "10.0.19041",
       "installer": "Switchr-Setup-win-x64.exe",
       "portable": "Switchr-Portable-win-x64.zip",
       "size_mb": 226.7,
-      "size_bytes": 237693665,
-      "sha256": "51989e32a961fb63c9a720011421d98af63019de1738b972fdbb71c72ebdab25",
-      "portable_url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.06/Switchr-Portable-win-x64.zip",
+      "size_bytes": 237690258,
+      "sha256": "5ba8c58f30899cbe131dea97c3ffa299d9b6e2852b4aa132f3e639dfc7a20209",
+      "portable_url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.07/Switchr-Portable-win-x64.zip",
       "portable_size_mb": 312.2,
-      "portable_size_bytes": 327352351,
-      "portable_sha256": "d6ea1920ae566668a28875bf53604ae18a7ab29432f3cd48a894cda6ca03cf12"
+      "portable_size_bytes": 327392042,
+      "portable_sha256": "dbe9dba25cb423aded8e9c447cf8020d96fec6b31796bfcf77aa65950df3756f"
     },
     "linux": {
-      "url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.06/Switchr-linux-x64.tar.gz",
+      "url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.07/Switchr-linux-x64.tar.gz",
       "installer": "Switchr-linux-x64.tar.gz",
       "size_mb": 57.4,
-      "size_bytes": 60193115,
-      "sha256": "b060396cf6c5e6dd11774a700718a50049aaed462f40d9d711012464708347ad"
+      "size_bytes": 60196376,
+      "sha256": "f3bd499fa6e482bac11ae3a0a42133d29513c82c043f0b45dbe2570788391b67"
     }
   },
   "notes": [
-    "Pipeline GPU Zero-Copy end-to-end: GpuTexturePool, GpuBindingCache 16-slot LRU, jalur D3D11VA zero-copy untuk FFmpeg/Replay/CEF/WebView2 60fps dengan validasi lintas-device, pemulihan device mismatch, serta dukungan RGBA/P010 (#81)",
-    "Hardware Encoder Native (NVENC/AMF/QSV): NVENC async event completion dengan ring B-frame aman & flush EOS, perubahan bitrate dinamis (nvEncReconfigureEncoder), propagasi DTS/CTS B-frame + Enhanced RTMP HEVC, dan fallback otomatis CPU/MFT saat GPU gagal (#82)",
-    "Audio Low-Latency & ASIO Full-Duplex: AudioPacingThread MMCSS Critical dengan wake handle interruptible, AsioDriverHost full-duplex + AsioDirectRingOutput, buffer WASAPI/monitor lebih rapat, serta DSP RNNoise+Limiter pra-alokasi (#78)",
-    "Isolasi Crash VST3: trampoline SEH native (switchrvst3_guard) tanpa alokasi per-blok, sanitizer NaN, karantina plugin bermasalah, scanner VST3 out-of-process dengan deteksi host dotnet, serta blacklist atomik (#76)",
-    "Output Hardware Non-Blocking (DeckLink & AJA): antrean ring drop-oldest non-blocking dengan pemilik handle ref-counted anti-UAF, callback playback terjadwal DeckLink pada MTA thread, serta routing kanal & pacing VBI AutoCirculate AJA (#79)",
-    "Readback GPU & VirtualCam/Capture Berkecepatan Tinggi: salinan WC MOVNTDQA AVX2/SSE4.1 dengan MFENCE per-frame, GpuRingSlotLease zero-alloc, shader NV12/P010 satu-pass, SharedPicture event-wakeup tanpa drift PTS, dan jalur YUY2->NV12 AVX2/SSSE3 DirectShow (#77, #80)"
+    "Driver Audio & UX Kanal vMix-Style: nama kanal ASIO asli dari driver, WASAPI Exclusive 24/32-bit WAVEFORMATEXTENSIBLE dengan pemulihan hot-unplug, dukungan driver MME/WaveIn beserta pemulihan hot-unplug, serta pemilih kanal stereo/mono ala vMix (#86)",
+    "Negosiasi Format Kamera & Dekode MJPEG: enumerasi resolusi dan FPS yang didukung perangkat, routing upstream DirectShow IAMCrossbar, dekode MJPEG FFmpeg dengan buffer fallback berpenjaga batas dan normalisasi YUVJ, serta penanganan display-aperture dan pitch negatif NV12 Media Foundation (#87)",
+    "Fullscreen Layar Tunggal ala vMix: toggle Fullscreen pada konfigurasi monitor tunggal dengan jalan keluar aman (Esc, klik kanan, atau klik ganda), fungsi API Fullscreen/FullscreenOn/FullscreenOff, serta reset output terparkir saat perubahan multi-monitor (#85)",
+    "Audit Stabilitas & Keamanan Harian (28 perbaikan): pengerasan native C++ wrappers, Engine D3D11/HLSL, teardown thread-safe SEH/editor VST3, serialisasi ASIO & circuit breaker reset, zeroing DPAPI & proteksi CSRF Web API, serta urutan finish MediaRecorderSink (#84)"
   ],
   "notes_en": [
-    "End-to-end GPU Zero-Copy pipeline: GpuTexturePool, 16-slot LRU GpuBindingCache, and D3D11VA zero-copy paths for FFmpeg/Replay/CEF/WebView2 at 60fps with cross-device validation, device-mismatch recovery, and RGBA/P010 support (#81)",
-    "Native Hardware Encoder (NVENC/AMF/QSV): async NVENC event completion with safe B-frame ring & EOS flush, dynamic bitrate reconfiguration (nvEncReconfigureEncoder), B-frame DTS/CTS + Enhanced RTMP HEVC propagation, and automatic CPU/MFT fallback on GPU fault (#82)",
-    "Low-Latency Audio & Full-Duplex ASIO: MMCSS Critical AudioPacingThread with interruptible wake handle, full-duplex AsioDriverHost + AsioDirectRingOutput, tighter WASAPI/monitor buffers, and preallocated RNNoise+Limiter DSP (#78)",
-    "VST3 Crash Isolation: native C++ SEH guard trampoline (switchrvst3_guard) with zero per-block allocations, NaN sanitizer, fault quarantine, out-of-process VST3 scanner with dotnet host detection, and atomic blacklist (#76)",
-    "Non-Blocking Hardware Output (DeckLink & AJA): non-blocking drop-oldest ring queue with ref-counted UAF-safe handle ownership, MTA-threaded DeckLink scheduled playback callbacks, and AJA AutoCirculate channel routing & VBI pacing (#79)",
-    "High-Speed GPU Readback & VirtualCam/Capture: AVX2/SSE4.1 MOVNTDQA write-combining readback with per-frame MFENCE, zero-alloc GpuRingSlotLease, single-pass NV12/P010 shaders, event-driven SharedPicture without PTS drift, and AVX2/SSSE3 DirectShow YUY2->NV12 conversion (#77, #80)"
+    "Audio Drivers & vMix-Style Channel UX: real ASIO driver channel names, WASAPI Exclusive 24/32-bit WAVEFORMATEXTENSIBLE with hot-unplug recovery, MME/WaveIn driver support with hot-unplug recovery, and vMix-style stereo/mono channel selection (#86)",
+    "Camera Format Negotiation & MJPEG Decode: device-supported resolution & FPS negotiation, DirectShow IAMCrossbar upstream routing, FFmpeg MJPEG decode with bounds-checked fallback buffer & YUVJ normalization, and Media Foundation display-aperture & negative-pitch NV12 handling (#87)",
+    "vMix-Style Single-Screen Fullscreen: single-monitor Fullscreen toggle with safe exit (Esc, right-click, or double-click), Fullscreen/FullscreenOn/FullscreenOff API functions, and parked-output multi-monitor reset (#85)",
+    "Daily Stability & Security Audit (28 verified fixes): hardened Native C++ wrappers, D3D11/HLSL Engine, thread-safe VST3 SEH/editor teardown, ASIO serialization & reset circuit breaker, DPAPI zeroing & Web API CSRF hardening, and MediaRecorderSink finish ordering (#84)"
   ]
 }
