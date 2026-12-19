@@ -1,42 +1,38 @@
 {
-  "version": "0.07",
-  "url": "https://github.com/sansaks-jpg/switchr-update/releases/tag/v0.07",
+  "version": "0.08",
+  "url": "https://github.com/sansaks-jpg/switchr-update/releases/tag/v0.08",
   "size_mb": 226.7,
-  "size_bytes": 237690258,
+  "size_bytes": 237731742,
   "min_windows": "10.0.19041",
-  "sha256": "5ba8c58f30899cbe131dea97c3ffa299d9b6e2852b4aa132f3e639dfc7a20209",
+  "sha256": "2217c65581444cebae0cfe4b8f8a85f3876759cddd85d3b7f90db778098cadd6",
   "platforms": {
     "windows": {
-      "url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.07/Switchr-Setup-win-x64.exe",
+      "url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.08/Switchr-Setup-win-x64.exe",
       "min_os": "10.0.19041",
       "installer": "Switchr-Setup-win-x64.exe",
       "portable": "Switchr-Portable-win-x64.zip",
       "size_mb": 226.7,
-      "size_bytes": 237690258,
-      "sha256": "5ba8c58f30899cbe131dea97c3ffa299d9b6e2852b4aa132f3e639dfc7a20209",
-      "portable_url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.07/Switchr-Portable-win-x64.zip",
+      "size_bytes": 237731742,
+      "sha256": "2217c65581444cebae0cfe4b8f8a85f3876759cddd85d3b7f90db778098cadd6",
+      "portable_url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.08/Switchr-Portable-win-x64.zip",
       "portable_size_mb": 312.2,
-      "portable_size_bytes": 327392042,
-      "portable_sha256": "dbe9dba25cb423aded8e9c447cf8020d96fec6b31796bfcf77aa65950df3756f"
+      "portable_size_bytes": 327402914,
+      "portable_sha256": "6f97bf636e16b93be398b3c861f4d003cff010b4f6bdff44e03cd9642154969b"
     },
     "linux": {
-      "url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.07/Switchr-linux-x64.tar.gz",
+      "url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.08/Switchr-linux-x64.tar.gz",
       "installer": "Switchr-linux-x64.tar.gz",
       "size_mb": 57.4,
-      "size_bytes": 60196376,
-      "sha256": "f3bd499fa6e482bac11ae3a0a42133d29513c82c043f0b45dbe2570788391b67"
+      "size_bytes": 60213985,
+      "sha256": "04ba84ff088a074605972edb677cfcee12da2b4b3861ec3cbf25f0d6f1d778f1"
     }
   },
   "notes": [
-    "Driver Audio & UX Kanal vMix-Style: nama kanal ASIO asli dari driver, WASAPI Exclusive 24/32-bit WAVEFORMATEXTENSIBLE dengan pemulihan hot-unplug, dukungan driver MME/WaveIn beserta pemulihan hot-unplug, serta pemilih kanal stereo/mono ala vMix (#86)",
-    "Negosiasi Format Kamera & Dekode MJPEG: enumerasi resolusi dan FPS yang didukung perangkat, routing upstream DirectShow IAMCrossbar, dekode MJPEG FFmpeg dengan buffer fallback berpenjaga batas dan normalisasi YUVJ, serta penanganan display-aperture dan pitch negatif NV12 Media Foundation (#87)",
-    "Fullscreen Layar Tunggal ala vMix: toggle Fullscreen pada konfigurasi monitor tunggal dengan jalan keluar aman (Esc, klik kanan, atau klik ganda), fungsi API Fullscreen/FullscreenOn/FullscreenOff, serta reset output terparkir saat perubahan multi-monitor (#85)",
-    "Audit Stabilitas & Keamanan Harian (28 perbaikan): pengerasan native C++ wrappers, Engine D3D11/HLSL, teardown thread-safe SEH/editor VST3, serialisasi ASIO & circuit breaker reset, zeroing DPAPI & proteksi CSRF Web API, serta urutan finish MediaRecorderSink (#84)"
+    "Kontrol Fullscreen ala vMix 28/29 & Multi-Monitor Mixed-DPI: penempatan akurat ke monitor eksternal (termasuk mixed-DPI & koordinat negatif), sembunyikan kursor di VideoHost, opsi per-display On Top/Hide Cursor/MultiView Click-to-Select/Custom Position, menu konteks Exit Fullscreen, dan 6 shortcut/API Fullscreen/Fullscreen2 (#90)",
+    "Audit Stabilitas & Keamanan Harian (28 perbaikan lintas 7 domain): drain EAGAIN & cache SwsContext switchrff, stride switchrav1, ResizeBuffers/UAF & HDR-to-SDR Engine D3D11/HLSL, WASAPI Exclusive/ASIO/MonitorOutput/VST3/Mix-Minus, FFmpeg/DirectShow/NV12/SRT/NDI, guard UI async, dan pengerasan supply chain CI dengan GPG MSYS2 & SHA-pinning Actions (#89)"
   ],
   "notes_en": [
-    "Audio Drivers & vMix-Style Channel UX: real ASIO driver channel names, WASAPI Exclusive 24/32-bit WAVEFORMATEXTENSIBLE with hot-unplug recovery, MME/WaveIn driver support with hot-unplug recovery, and vMix-style stereo/mono channel selection (#86)",
-    "Camera Format Negotiation & MJPEG Decode: device-supported resolution & FPS negotiation, DirectShow IAMCrossbar upstream routing, FFmpeg MJPEG decode with bounds-checked fallback buffer & YUVJ normalization, and Media Foundation display-aperture & negative-pitch NV12 handling (#87)",
-    "vMix-Style Single-Screen Fullscreen: single-monitor Fullscreen toggle with safe exit (Esc, right-click, or double-click), Fullscreen/FullscreenOn/FullscreenOff API functions, and parked-output multi-monitor reset (#85)",
-    "Daily Stability & Security Audit (28 verified fixes): hardened Native C++ wrappers, D3D11/HLSL Engine, thread-safe VST3 SEH/editor teardown, ASIO serialization & reset circuit breaker, DPAPI zeroing & Web API CSRF hardening, and MediaRecorderSink finish ordering (#84)"
+    "vMix 28/29 Fullscreen Controls & Multi-Monitor Mixed-DPI: reliable extended monitor placement (including mixed-DPI & negative coordinates), VideoHost cursor hiding, per-display On Top/Hide Cursor/MultiView Click-to-Select/Custom Position options, Exit Fullscreen context menu, and 6 Fullscreen/Fullscreen2 API/shortcut actions (#90)",
+    "Daily Stability & Security Audit (28 fixes across 7 domains): switchrff EAGAIN drain & SwsContext cache, switchrav1 stride validation, D3D11/HLSL ResizeBuffers/UAF & HDR-to-SDR tone mapping, WASAPI Exclusive/ASIO/MonitorOutput/VST3/Mix-Minus, FFmpeg/DirectShow/NV12/SRT/NDI, UI async guards, and CI supply-chain hardening with MSYS2 GPG & SHA-pinned Actions (#89)"
   ]
 }
