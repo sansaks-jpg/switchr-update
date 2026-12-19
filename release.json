@@ -1,38 +1,36 @@
 {
-  "version": "0.08",
-  "url": "https://github.com/sansaks-jpg/switchr-update/releases/tag/v0.08",
+  "version": "0.08.1",
+  "url": "https://github.com/sansaks-jpg/switchr-update/releases/tag/v0.08.1",
   "size_mb": 226.7,
-  "size_bytes": 237731742,
+  "size_bytes": 237709986,
   "min_windows": "10.0.19041",
-  "sha256": "2217c65581444cebae0cfe4b8f8a85f3876759cddd85d3b7f90db778098cadd6",
+  "sha256": "b030c7daec6c310908102706a1b9af518cbaf76426a46e140a8adf991c3a344f",
   "platforms": {
     "windows": {
-      "url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.08/Switchr-Setup-win-x64.exe",
+      "url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.08.1/Switchr-Setup-win-x64.exe",
       "min_os": "10.0.19041",
       "installer": "Switchr-Setup-win-x64.exe",
       "portable": "Switchr-Portable-win-x64.zip",
       "size_mb": 226.7,
-      "size_bytes": 237731742,
-      "sha256": "2217c65581444cebae0cfe4b8f8a85f3876759cddd85d3b7f90db778098cadd6",
-      "portable_url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.08/Switchr-Portable-win-x64.zip",
+      "size_bytes": 237709986,
+      "sha256": "b030c7daec6c310908102706a1b9af518cbaf76426a46e140a8adf991c3a344f",
+      "portable_url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.08.1/Switchr-Portable-win-x64.zip",
       "portable_size_mb": 312.2,
-      "portable_size_bytes": 327402914,
-      "portable_sha256": "6f97bf636e16b93be398b3c861f4d003cff010b4f6bdff44e03cd9642154969b"
+      "portable_size_bytes": 327403792,
+      "portable_sha256": "4b8e69d41bf2bb0ced6e48ac3b68a9d2bb152a184cf0d24a94cf88fed4ecb50e"
     },
     "linux": {
-      "url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.08/Switchr-linux-x64.tar.gz",
+      "url": "https://github.com/sansaks-jpg/switchr-update/releases/download/v0.08.1/Switchr-linux-x64.tar.gz",
       "installer": "Switchr-linux-x64.tar.gz",
       "size_mb": 57.4,
-      "size_bytes": 60213985,
-      "sha256": "04ba84ff088a074605972edb677cfcee12da2b4b3861ec3cbf25f0d6f1d778f1"
+      "size_bytes": 60204474,
+      "sha256": "d89a4dcb079797d42504faa7780cab4fffaf5f4fff3e39bad090e79e6647c5e3"
     }
   },
   "notes": [
-    "Kontrol Fullscreen ala vMix 28/29 & Multi-Monitor Mixed-DPI: penempatan akurat ke monitor eksternal (termasuk mixed-DPI & koordinat negatif), sembunyikan kursor di VideoHost, opsi per-display On Top/Hide Cursor/MultiView Click-to-Select/Custom Position, menu konteks Exit Fullscreen, dan 6 shortcut/API Fullscreen/Fullscreen2 (#90)",
-    "Audit Stabilitas & Keamanan Harian (28 perbaikan lintas 7 domain): drain EAGAIN & cache SwsContext switchrff, stride switchrav1, ResizeBuffers/UAF & HDR-to-SDR Engine D3D11/HLSL, WASAPI Exclusive/ASIO/MonitorOutput/VST3/Mix-Minus, FFmpeg/DirectShow/NV12/SRT/NDI, guard UI async, dan pengerasan supply chain CI dengan GPG MSYS2 & SHA-pinning Actions (#89)"
+    "Hotfix auto-updater gagal mengunduh (\"Update download redirected to a disallowed host\"): membatasi pemeriksaan path traversal di UpdateCheck.HasPathTraversal hanya pada bagian path sebelum query string agar redirect GitHub Releases CDN (release-assets.githubusercontent.com) dengan parameter SAS %2F tidak ikut terblokir"
   ],
   "notes_en": [
-    "vMix 28/29 Fullscreen Controls & Multi-Monitor Mixed-DPI: reliable extended monitor placement (including mixed-DPI & negative coordinates), VideoHost cursor hiding, per-display On Top/Hide Cursor/MultiView Click-to-Select/Custom Position options, Exit Fullscreen context menu, and 6 Fullscreen/Fullscreen2 API/shortcut actions (#90)",
-    "Daily Stability & Security Audit (28 fixes across 7 domains): switchrff EAGAIN drain & SwsContext cache, switchrav1 stride validation, D3D11/HLSL ResizeBuffers/UAF & HDR-to-SDR tone mapping, WASAPI Exclusive/ASIO/MonitorOutput/VST3/Mix-Minus, FFmpeg/DirectShow/NV12/SRT/NDI, UI async guards, and CI supply-chain hardening with MSYS2 GPG & SHA-pinned Actions (#89)"
+    "Auto-updater download hotfix (\"Update download redirected to a disallowed host\"): scoped UpdateCheck.HasPathTraversal to the URI path before the query string so GitHub Releases CDN redirects (release-assets.githubusercontent.com) with %2F in SAS query parameters are no longer rejected"
   ]
 }
